@@ -52,7 +52,7 @@ export default function Home() {
               <section className="pb-2">
                 <h2 className="text-sm uppercase font-bold text-blue-700 tracking-wider pb-0.5 mb-1.5">PROFILE</h2>
                 <p className="text-xs text-gray-700 leading-tight">
-                  Aspiring Software Engineer currently pursuing BCA, committed to continuous learning and hands-on development. Seeking opportunities that allow me to contribute to meaningful projects while developing strong engineering skills.
+                  Self-driven BCA student with a solid understanding of modern web technologies, problem-solving, and software development principles. Skilled in React, JavaScript, Python, and DSA. Seeking an opportunity to leverage my skills, learn from industry professionals, and contribute to impactful projects. I am passionate about building efficient, user-focused applications and continuously improving my technical abilities. Known for quick learning, attention to detail, and a strong commitment to delivering quality work within deadlines. Motivated to grow in a collaborative environment and take on real-world challenges in the field of software development.
                 </p>
               </section>
 
@@ -140,9 +140,9 @@ export default function Home() {
               {/* Projects */}
               <section className="pb-2">
                 <h2 className="text-sm uppercase font-bold text-blue-700 tracking-wider pb-0.5 mb-1.5">Projects</h2>
-                <div className="space-y-1.5">
+                <div className="space-y-2 divide-y divide-gray-200">
                   {/* Project 3 */}
-                  <div className="p-1.5 bg-gray-50 rounded-lg">
+                  <div className="pt-0 pb-1.5">
                     <div className="flex items-start justify-between">
                       <div className="flex items-center gap-1.5">
                         <div className="w-5 h-5 bg-indigo-100 text-indigo-700 rounded-md flex items-center justify-center flex-shrink-0 text-[10px]">▣</div>
@@ -152,21 +152,27 @@ export default function Home() {
                       </div>
                       <div className="text-[10px] text-gray-500 whitespace-nowrap">2025</div>
                     </div>
+                    <p className="mt-0.5 text-xs text-gray-700">
+                      A comprehensive travel destination explorer built with React that helps users discover and explore travel destinations worldwide. Features an intuitive interface with rich visual content and detailed destination information.
+                    </p>
                     <ul className="mt-1 list-disc list-inside text-xs text-gray-700 space-y-0.5">
                       <li>
-                        Explore travel destinations worldwide with images, descriptions, and highlights.
+                        <span className="font-semibold">Visual Discovery:</span> Browse destinations with high-quality images, descriptions, and key highlights to inspire travel planning.
                       </li>
                       <li>
-                        Features a smooth, responsive, and user-friendly interface for seamless browsing.
+                        <span className="font-semibold">Responsive Design:</span> Smooth, responsive, and user-friendly interface optimized for seamless browsing across all devices.
                       </li>
                       <li>
-                        Allows users to easily discover and learn about new and exciting places.
+                        <span className="font-semibold">Interactive Exploration:</span> Easily discover and learn about new and exciting places with organized categories and search functionality.
+                      </li>
+                      <li>
+                        <span className="font-semibold">Rich Content:</span> Detailed information including attractions, best time to visit, and travel tips for each destination.
                       </li>
                     </ul>
                   </div>
 
                   {/* Project 1 */}
-                  <div className="p-1.5 bg-gray-50 rounded-lg">
+                  <div className="pt-1.5 pb-1.5">
                     <div className="flex items-start justify-between">
                       <div className="flex items-center gap-1.5">
                         <div className="w-5 h-5 bg-indigo-100 text-indigo-700 rounded-md flex items-center justify-center flex-shrink-0 text-[10px]">▣</div>
@@ -176,21 +182,27 @@ export default function Home() {
                       </div>
                       <div className="text-[10px] text-gray-500 whitespace-nowrap">2024</div>
                     </div>
+                    <p className="mt-0.5 text-xs text-gray-700">
+                      An interactive data visualization application that provides comprehensive information about countries worldwide. Built with React and data visualization libraries to present complex geographical and demographic data in an accessible format.
+                    </p>
                     <ul className="mt-1 list-disc list-inside text-xs text-gray-700 space-y-0.5">
                       <li>
-                      Displays detailed country information such as population, capital, area, and other data.
+                        <span className="font-semibold">Comprehensive Data Display:</span> Detailed country information including population, capital, area, languages, currencies, and geographical data.
                       </li>
                       <li>
-                      Includes charts and graphs for visualizing population and area.
+                        <span className="font-semibold">Data Visualization:</span> Interactive charts and graphs for visualizing population trends, area comparisons, and demographic statistics.
                       </li>
                       <li>
-                      Includes sorting functionality for sorting by country name and capital name.
+                        <span className="font-semibold">Advanced Sorting:</span> Multi-criteria sorting functionality allowing users to sort by country name, capital, population, and area for easy comparison.
+                      </li>
+                      <li>
+                        <span className="font-semibold">Search & Filter:</span> Quick search capabilities and filtering options to find specific countries or regions efficiently.
                       </li>
                     </ul>
                   </div>
 
                   {/* Project 2 */}
-                  <div className="p-1.5 bg-gray-50 rounded-lg">
+                  <div className="pt-1.5 pb-1.5">
                     <div className="flex items-start justify-between">
                       <div className="flex items-center gap-1.5">
                         <div className="w-5 h-5 bg-indigo-100 text-indigo-700 rounded-md flex items-center justify-center flex-shrink-0 text-[10px]">▣</div>
@@ -201,17 +213,23 @@ export default function Home() {
                       <div className="text-[10px] text-gray-500 whitespace-nowrap">2025</div>
                     </div>
                     <p className="mt-0.5 text-xs text-gray-700">
-                      A dynamic quiz application built with the MERN stack (MongoDB, Express.js, React, Node.js) that allows users to test their knowledge across various topics. The app features a user-friendly interface and robust backend functionality.
+                      A full-stack quiz application built with the MERN stack (MongoDB, Express.js, React, Node.js) that enables users to test their knowledge across various topics. Features a modern, intuitive interface with comprehensive backend functionality for seamless quiz management and user experience.
                     </p>
                     <ul className="mt-1 list-disc list-inside text-xs text-gray-700 space-y-0.5">
                       <li>
-                        <span className="font-semibold">Interactive Quiz Experience:</span> Users can select quizzes, answer questions, and receive real-time feedback on their performance.
+                        <span className="font-semibold">Interactive Quiz Experience:</span> Users can select from multiple quiz categories, answer timed questions, and receive real-time feedback on their performance with detailed score breakdowns.
                       </li>
                       <li>
-                        <span className="font-semibold">Dynamic Content:</span> Questions and quiz categories are fetched from the backend, allowing for easy updates and expansion.
+                        <span className="font-semibold">Dynamic Content Management:</span> Questions and quiz categories are fetched from MongoDB backend, allowing for easy content updates, expansion, and customization without code changes.
                       </li>
                       <li>
-                        <span className="font-semibold">User Authentication:</span> Secure sign-up and login functionality to track user progress and scores.
+                        <span className="font-semibold">User Authentication & Progress Tracking:</span> Secure JWT-based sign-up and login functionality to track individual user progress, quiz history, and cumulative scores over time.
+                      </li>
+                      <li>
+                        <span className="font-semibold">RESTful API Architecture:</span> Well-structured Express.js backend with clean API endpoints for quiz retrieval, answer submission, and user data management.
+                      </li>
+                      <li>
+                        <span className="font-semibold">Responsive Design:</span> Mobile-first responsive interface ensuring optimal user experience across all devices and screen sizes.
                       </li>
                     </ul>
                   </div>
