@@ -6,3 +6,35 @@
 body {
   @apply bg-gray-50 text-gray-900;
 }
+
+/* Print styles for PDF download */
+@media print {
+  body {
+    background: white;
+  }
+  
+  .print\:hidden {
+    display: none !important;
+  }
+  
+  /* Remove padding and ensure content fits on page */
+  .min-h-screen {
+    padding: 0 !important;
+  }
+  
+  /* Ensure links are visible in print */
+  a {
+    text-decoration: underline;
+    color: inherit;
+  }
+  
+  /* Prevent page breaks inside sections */
+  section {
+    page-break-inside: avoid;
+  }
+  
+  /* Remove shadows and adjust spacing for print */
+  .shadow-xl {
+    box-shadow: none;
+  }
+}
