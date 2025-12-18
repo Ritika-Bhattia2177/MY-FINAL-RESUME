@@ -9,6 +9,11 @@ body {
 
 /* Print styles for PDF download */
 @media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  
   body {
     background: white;
   }
@@ -20,11 +25,17 @@ body {
   /* Remove padding and ensure content fits on page */
   .min-h-screen {
     padding: 0 !important;
+    margin: 0 !important;
+  }
+  
+  /* Optimize page layout */
+  .mx-auto {
+    max-width: 100% !important;
   }
   
   /* Ensure links are visible in print */
   a {
-    text-decoration: underline;
+    text-decoration: none;
     color: inherit;
   }
   
@@ -36,5 +47,15 @@ body {
   /* Remove shadows and adjust spacing for print */
   .shadow-xl {
     box-shadow: none;
+  }
+  
+  .rounded-lg {
+    border-radius: 0;
+  }
+  
+  /* Ensure proper spacing */
+  @page {
+    margin: 0.5in;
+    size: letter;
   }
 }

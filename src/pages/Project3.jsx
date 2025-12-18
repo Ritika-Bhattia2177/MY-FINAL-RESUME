@@ -22,7 +22,7 @@ export default function Project3() {
         <div className="flex items-center justify-between mt-8">
           <a 
             className="inline-block text-indigo-600 hover:text-indigo-700 font-semibold" 
-            href="https://tripmind-frontend.vercel.app/" 
+            href="https://new-trip-mind-frontend.vercel.app" 
             target="_blank" 
             rel="noopener noreferrer"
           >
